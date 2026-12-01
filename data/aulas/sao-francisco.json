@@ -1,0 +1,96 @@
+{
+  "id": "sao-francisco",
+  "title": "Por que o São Francisco vai para o norte antes de chegar ao mar?",
+  "description": "Da Serra da Canastra ao Atlântico, siga o rio São Francisco e veja como o relevo e seus afluentes explicam o caminho da água pelo interior do Brasil.",
+  "sources": [
+    {
+      "title": "Agência Peixe Vivo e ANA — O percurso do São Francisco",
+      "url": "https://www.gov.br/ana/pt-br/todos-os-documentos-do-portal/documentos-sas/arquivos/agencia-peixe-vivo/sf/relatorio-anual-resultados/cg-014-2010/cg-014-2010-agbpv-cbhsf-rel-gestao-ex2019.pdf#page=144"
+    },
+    {
+      "title": "ANA — As principais nascentes e os afluentes do São Francisco",
+      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/estudo-da-ana-aponta-vulnerabilidades-em-aquiferos-da-bacia-do-sao-francisco/resumo-executivo_carste-sao-francisco.pdf#page=12"
+    },
+    {
+      "title": "IBGE Educa — Bacias hidrográficas e divisores de águas",
+      "url": "https://educa.ibge.gov.br/jovens/materias-especiais/22363-o-que-esta-acontecendo-com-a-nossa-terra.html"
+    },
+    {
+      "title": "Governo da Bahia — Relevo da bacia do Rio Grande",
+      "url": "https://www.ba.gov.br/sihs/sites/site-sihs/files/2025-07/MSB%2003%20BACIA%20DO%20RIO%20GRANDE_Rev_Nizete_10.04.2025%20D.pdf#page=51"
+    },
+    {
+      "title": "Governo da Bahia — Nascente e curso do Rio Grande",
+      "url": "https://www.ba.gov.br/sihs/sites/site-sihs/files/2024-08/RELAT%C3%93RIO%20DE%20DIAGN%C3%93STICO%20%20MSB%20BACIA%20DO%20RIO%20GRANDE.pdf#page=42"
+    },
+    {
+      "title": "Governo da Bahia — O encontro do Rio Grande com o São Francisco",
+      "url": "https://www.ba.gov.br/seagri/noticias/2008/03/10/uso-das-%C3%A1guas-da-bacia-do-rio-grande-ganham-aten%C3%A7%C3%A3o"
+    },
+    {
+      "title": "ICMBio — O cânion do São Francisco na região de Xingó",
+      "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/planos-de-manejo-integrado-do-fogo/PMIFmona_final.pdf#page=10"
+    },
+    {
+      "title": "Codevasf — Nascentes, foz e extensão da bacia do São Francisco",
+      "url": "https://www.gov.br/codevasf/pt-br/acesso-a-informacao/institucional/area-de-atuacao/bacias-hidrograficas"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "caminho",
+      "title": "O caminho da Canastra ao mar",
+      "labels": [
+        "Serra da Canastra",
+        "Interior do Brasil",
+        "Oceano Atlântico"
+      ],
+      "caption": "O esquema resume o percurso da nascente histórica, em Minas Gerais, até a foz.",
+      "narration": "Se você fosse ligar a Serra da Canastra ao Atlântico num mapa, talvez puxasse uma linha para a direita. O rio São Francisco faz um caminho bem diferente. Vamos partir da nascente histórica, no interior de Minas Gerais. Ela fica numa região serrana, no município de São Roque de Minas.\n\nDali, o rio segue por um longo trecho rumo ao norte. Olhe o tamanho da volta entre a serra e o oceano. Para entender esse caminho pelo interior, experimente tirar os estados do mapa por um instante.\n\nO rio só chega ao Atlântico depois de virar em direção ao litoral. A foz fica entre Alagoas e Sergipe. Guarde esses dois pontos, a serra e a foz. Agora imagine que você consegue ver o relevo entre eles, com as serras mais altas e os vales por onde a água passa."
+    },
+    {
+      "id": "divisor",
+      "title": "Duas gotas, dois caminhos",
+      "labels": [
+        "Topo da serra",
+        "Encostas opostas",
+        "Rios diferentes"
+      ],
+      "caption": "A linha alta onde as águas se separam é o divisor de águas.",
+      "narration": "Imagine duas gotas caindo bem perto uma da outra, no alto de uma serra. No nosso esquema, elas tocam o solo de lados diferentes dessa linha alta.\n\nAo escoar pela superfície, uma vai para a esquerda e entra num córrego. A outra escorre pela encosta oposta e vai parar em outro córrego. A linha alta onde elas se separam é o divisor de águas. No perfil da serra, dá para apontar onde os caminhos se separam antes de ver os rios.\n\nMesmo começando quase juntas, as gotas podem seguir por rios diferentes. Se a gente contornar os divisores em volta de um conjunto de riachos e rios que drenam para a mesma saída, aparece o limite da bacia. Para acompanhar o percurso da água, observe para onde o terreno desce em cada trecho."
+    },
+    {
+      "id": "afluente",
+      "title": "Onde o Rio Grande entra na história",
+      "labels": [
+        "Chapadas do oeste",
+        "Rio Grande",
+        "Encontro em Barra"
+      ],
+      "caption": "Em Barra, na Bahia, o Rio Grande se junta ao São Francisco.",
+      "narration": "No oeste da Bahia dá para ver esse princípio em ação. Ali, as chapadas ficam em terrenos mais altos que as áreas próximas ao vale do São Francisco. O esquema deixa as curvas de lado para mostrar o desnível.\n\nA água que escoa por parte dessas terras encontra córregos que alimentam o Rio Grande. Ele nasce perto da divisa entre a Bahia e Goiás. Siga esse afluente pelo oeste da Bahia em direção ao vale.\n\nNa cidade de Barra, o Rio Grande desemboca no São Francisco. Esse encontro é uma confluência. É onde duas linhas que você seguia separadas no mapa passam a ser um só curso. A água que já atravessou uma parte da Bahia pelo Rio Grande agora segue o caminho do São Francisco até o mar."
+    },
+    {
+      "id": "curva",
+      "title": "A curva em direção ao Atlântico",
+      "labels": [
+        "Norte da Bahia",
+        "Região de Xingó",
+        "Foz no Atlântico"
+      ],
+      "caption": "No mapa, o rio muda de direção e segue pelo seu vale em direção ao mar.",
+      "narration": "De volta ao curso principal, dá para acompanhar o grande arco perto do norte da Bahia. É nessa parte do mapa que o rio começa a mudar de direção, tomando o rumo geral de leste.\n\nNa região de Xingó, o curso passa entre paredões de rocha. É um trecho de cânion que hoje está ocupado pelo reservatório da usina. A direção no mapa mudou. A água continua seguindo rio abaixo.\n\nPor fim, o São Francisco chega ao Atlântico. Numa folha de papel, mover a mão para cima diz apenas que você está indo para o norte. Para saber se o rio desce, compare a altura da água ao longo do vale. Quando você olha o vale de cima, as curvas aparecem com mais clareza do que essa diferença de altura. Esse desnível ajuda a ler o caminho mesmo onde a linha do rio faz curvas."
+    },
+    {
+      "id": "bacia",
+      "title": "O rio é uma linha e a bacia é uma área",
+      "labels": [
+        "Chuva no terreno",
+        "Rede de afluentes",
+        "Saída para o mar"
+      ],
+      "caption": "A bacia reúne terras de onde a água pode chegar ao rio por caminhos diferentes.",
+      "narration": "A chuva pode cair bem longe da linha azul que marca o São Francisco. Parte da água que escoa pela superfície acaba em algum córrego. Daí em diante, dá para seguir o percurso pela rede de rios.\n\nO curso principal passa por cinco estados. A bacia alcança também parte de Goiás e do Distrito Federal. Um afluente pode começar longe, receber água de outros córregos e encontrar o São Francisco mais adiante. É assim que áreas distantes do leito entram no mesmo sistema de drenagem. Para testar, siga o Rio Grande até a cidade de Barra. Ali, continue pelo São Francisco até encontrar o litoral.\n\nAgora olhe de novo para a curva enorme do começo. O percurso fica mais fácil de ler quando você enxerga de onde a água vem, em que rios ela se junta e por onde finalmente sai para o mar."
+    }
+  ]
+}

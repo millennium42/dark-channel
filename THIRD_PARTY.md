@@ -1,0 +1,7 @@
+# Procedência e licenças
+
+- O código, a documentação e os exemplos autorais deste repositório usam a [licença MIT](LICENSE). Os materiais de terceiros preservam suas próprias licenças.
+- [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo/blob/7248b48f4ce89b1601f5aedc07b629792e0d5087/app/services/video_project.py) fornece o módulo local em `vendor/moneyprinterturbo/video_project.py`. A revisão é `7248b48f4ce89b1601f5aedc07b629792e0d5087` e o SHA-256 do arquivo é `38fba6198df0099466bd75cda3e8940dbf8cee49a7e6932195252c0f7a24b54e`. O [aviso MIT original](vendor/moneyprinterturbo/LICENSE) acompanha o arquivo.
+- Os contornos de demonstração são derivados do Natural Earth 5.1.2, cujos dados estão no domínio público. As descrições trazem fontes por episódio. [Proveniência](data/README.md) · [Termos do Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/)
+- `piper-tts` e Pillow são instalados via PyPI. FFmpeg, FFprobe e as fontes são ferramentas do ambiente. O repositório não distribui os binários nem arquivos de fontes. [Licença do Piper](https://github.com/OHF-Voice/piper1-gpl/blob/main/COPYING) · [Licença do Pillow](https://github.com/python-pillow/Pillow/blob/main/LICENSE) · [Licenças do FFmpeg](https://ffmpeg.org/legal.html)
+- O instalador de voz baixa Cadu e confere o SHA-256 do modelo, da configuração e da ficha. A revisão fixada documenta gravações CC0 e base de treinamento CC0. [Ficha da voz](https://huggingface.co/rhasspy/piper-voices/blob/e9ab671f2a0e50a701b34361136ba3e6a3a9eb0c/pt/pt_BR/cadu/medium/MODEL_CARD)

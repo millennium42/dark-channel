@@ -1,0 +1,18 @@
+:root {
+  font: 100%/1.65 system-ui, sans-serif;
+  background: #101d29;
+  color: #f5f6ed;
+}
+main {
+  width: min(100% - 2.5rem, 42rem);
+  margin: clamp(2rem, 7vw, 6rem) auto;
+}
+h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 8vw, 4rem);
+  line-height: 1.15;
+}
+h2 { margin-top: 2rem; }
+a { color: #79ecc8; text-underline-offset: .15em; }
+a:focus-visible { outline: 2px solid #ffd484; outline-offset: 3px; }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; }
